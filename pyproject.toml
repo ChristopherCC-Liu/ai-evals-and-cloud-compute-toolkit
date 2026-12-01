@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-evals-and-cloud-compute-toolkit"
+version = "0.1.0"
+description = "Sanitized non-open-source portfolio showcase for position-debiased multi-agent blind evaluation, single-flight LLM concurrency, AST boundary enforcement, and abridged keyless Cloud Batch spec orchestration."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.optional-dependencies]
+cloud = [
+    "google-auth>=2.35.0",
+    "google-cloud-storage>=2.18.0",
+    "pyjwt[crypto]>=2.9.0",
+    "requests>=2.32.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,30 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+dist/
+build/
+
+# Secrets, private keys & cloud credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*federated_signer*.json
+*service_account*.json
+
+# Sealed holdout / evaluation lockbox paths
+lockbox/
+*lockbox*/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
